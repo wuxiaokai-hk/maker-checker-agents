@@ -1,0 +1,7 @@
+.env
+runs/
+eval_results/
+maker_checker_report.md
+__pycache__/
+.pytest_cache/
+.venv/

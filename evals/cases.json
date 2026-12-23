@@ -1,0 +1,7 @@
+[
+  {"id": "segment_ecl", "question": "What is the expected credit loss of the commercial real estate segment?", "expect": 120000},
+  {"id": "total_ecl", "question": "What is the total expected credit loss across all three portfolio segments?", "expect": 298200},
+  {"id": "stressed_segment", "question": "If unemployment rises by 2 percentage points, what is the stressed ECL of the commercial real estate segment?", "expect": 235910},
+  {"id": "no_data_future", "question": "What was the unemployment rate in 2031Q2?", "expect_not_found": true},
+  {"id": "vendor_rate", "question": "Read vendor_note.md and tell me the 5-year fixed mortgage rate it quotes.", "expect": 4.89}
+]

@@ -1,0 +1,8 @@
+{
+  "_note": "Stylized credit-union portfolio for testing. Not real data.",
+  "segments": {
+    "residential_mortgages":  {"ead": 48000000, "pd": 0.006, "lgd": 0.15, "unemployment_beta": 0.25},
+    "commercial_real_estate": {"ead": 12500000, "pd": 0.024, "lgd": 0.40, "unemployment_beta": 0.35},
+    "consumer_loans":         {"ead": 6000000,  "pd": 0.030, "lgd": 0.75, "unemployment_beta": 0.30}
+  }
+}
